@@ -1,0 +1,34 @@
+TEAM ASSIGNMENT - UniTrace V4 (master folder: unitrace/)
+============================================================
+Member: Farhan
+Role: Member 4 (Easier) - Admin screens, setup guide and QA coordination
+
+Files assigned to you (5), relative to the master folder unitrace/:
+
+   1. unitrace/README.txt
+   2. unitrace/pages/admin_dashboard.php
+   3. unitrace/pages/admin_users.php
+   4. unitrace/pages/admin_items.php
+   5. unitrace/pages/admin_reports.php
+
+YOUR TESTING
+------------------------------------------------------------
+Admin dashboard, users, manage items and reports screens; admin-only visibility; table filters; empty and error states; installation steps from README.
+
+Test your own files one by one on the master XAMPP copy.
+Keep a test sheet: test no., steps, expected result, Pass/Fail, screenshot, bug notes.
+
+HANDOVER (send to Anees Ur Rehman)
+------------------------------------------------------------
+1. List of files you checked or changed
+2. Test sheet with Pass/Fail
+3. Screenshots or a short screen recording
+4. Bugs found and how they were fixed
+5. Known limitations
+6. Short explanation of how your module works
+
+IMPORTANT
+------------------------------------------------------------
+This zip contains only your files. It is NOT a runnable copy. Work in ONE master
+UniTrace folder (the full V4 package) on XAMPP. Copy your edited files back into it.
+Do not change database names: the database is `unitrace` (database.sql creates it).
